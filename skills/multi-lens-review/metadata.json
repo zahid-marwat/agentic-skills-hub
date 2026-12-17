@@ -1,0 +1,32 @@
+{
+  "name": "multi-lens-review",
+  "display_name": "Multi-Lens Review",
+  "description": "Review a PR or diff through three independent focused lenses (correctness, security, test coverage), then deduplicate and validate findings.",
+  "category": "Code Quality & Review",
+  "tags": [
+    "code-review",
+    "multi-lens",
+    "security",
+    "test-coverage",
+    "pr-review"
+  ],
+  "framework": "Claude Code",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/skills",
+  "upstream_source": "https://github.com/agentskillexchange/skills/pull/13",
+  "original_path": "skills/multi-lens-review",
+  "author": "Agent Skill Exchange contributors (PR #13)",
+  "license": "MIT",
+  "source_commit": "1bf95e16258078260731afaee092386a32e54b8e",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

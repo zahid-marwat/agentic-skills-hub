@@ -1,0 +1,63 @@
+{
+  "collections": [
+    {
+      "slug": "code-review-and-qa",
+      "icon": "✅",
+      "title": "Code Review, Adversarial Audit & QA",
+      "summary": "Skeptical diff reviews, multi-lens audits, red-team falsification, pre-landing checks, and self-push verification gates.",
+      "skills": [
+        "code-review",
+        "gauntlet",
+        "multi-lens-review",
+        "pre-landing-review",
+        "self-push"
+      ]
+    },
+    {
+      "slug": "frontend-design-systems",
+      "icon": "🎨",
+      "title": "Frontend Craft, Design Systems & Accessibility",
+      "summary": "Anti-AI-slop design floors, curated visual themes, design intelligence catalogs, UI critiques, and React WCAG accessibility.",
+      "skills": [
+        "hallmark",
+        "impeccable",
+        "react-accessibility",
+        "ui-ux-pro-max"
+      ]
+    },
+    {
+      "slug": "autonomous-agent-workflows",
+      "icon": "🤖",
+      "title": "Autonomous Agents & Spec-Driven Engineering",
+      "summary": "Multi-phase autonomous session loops, ticket-queue verification, five-element scoping specs, and progressive context optimization.",
+      "skills": [
+        "autonomous-session-workflow",
+        "five-element-spec",
+        "progressive-disclosure",
+        "ralph-loop"
+      ]
+    },
+    {
+      "slug": "security-ops-and-diagnostics",
+      "icon": "🛡️",
+      "title": "Security Hygiene, Diagnostics & Developer Ops",
+      "summary": "Trust-boundary secure coding, deterministic debugging, safe Git worktree cleanup, and multi-tenant architecture patterns.",
+      "skills": [
+        "secure-coding",
+        "debugging-playbook",
+        "clean-closed-issue-worktrees",
+        "tenancy-development"
+      ]
+    },
+    {
+      "slug": "knowledge-and-triage",
+      "icon": "📚",
+      "title": "Technical Learning & Product Feedback Triage",
+      "summary": "Source-grounded pedagogy for dense technical material and structured P0-P3 triage of public customer review data.",
+      "skills": [
+        "concept-to-story",
+        "shopify-app-review-triage-workflow"
+      ]
+    }
+  ]
+}

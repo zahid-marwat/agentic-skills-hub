@@ -1,0 +1,31 @@
+{
+  "name": "pre-landing-review",
+  "display_name": "Pre-Landing Self-Review",
+  "description": "Structured self-review checklist to run before committing substantial code changes covering edge cases, error paths, tests, docs, and quality.",
+  "category": "Code Quality & Review",
+  "tags": [
+    "self-review",
+    "pre-commit",
+    "checklist",
+    "quality-gate"
+  ],
+  "framework": "Claude Code",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/skills",
+  "upstream_source": "https://github.com/gptme/gptme-contrib",
+  "original_path": "skills/pre-landing-review",
+  "author": "gptme",
+  "license": "MIT",
+  "source_commit": "1bf95e16258078260731afaee092386a32e54b8e",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

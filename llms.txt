@@ -1,0 +1,31 @@
+# Agentic Skills Hub
+
+Curated, verified, and attribution-backed library of reusable AI agent skills.
+
+## Machine-readable files
+
+- Catalog JSON: skills.json
+- Index JSON: skills-index.json
+- Codex manifest: codex.json
+- OpenClaw manifest: openclaw.json
+- Human catalog: CATALOG.md
+
+## Catalog summary
+
+- Approved skills: 19
+- Security reviewed skills: 19
+- Categories: 6
+
+## Skill layout
+
+- Instructions: skills/<slug>/SKILL.md
+- Provenance & metadata: skills/<slug>/metadata.json
+- Cross-agent delegation guide: skills/<slug>/USE_INSTRUCTIONS.md
+
+## Local CLI discovery
+
+```bash
+python scripts/search-skills.py <query>
+python scripts/validate-skills.py
+python scripts/security_scan.py skills
+```

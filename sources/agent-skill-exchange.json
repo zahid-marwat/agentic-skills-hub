@@ -1,0 +1,10 @@
+{
+  "name": "Agent Skill Exchange (walidboulanouar/skills)",
+  "repository": "https://github.com/walidboulanouar/skills",
+  "upstream_repository": "https://github.com/agentskillexchange/skills",
+  "source_commit": "1bf95e16258078260731afaee092386a32e54b8e",
+  "license": "MIT (Copyright (c) 2026 Agent Skill Exchange); individual upstream skills carry their own notices.",
+  "redistribution_status": "Selective intake completed: 12 verified MIT-licensed substantive skills imported with attribution; ~3,056 auto-extracted catalog stubs, 404/unverified upstream repos (e.g. sirmarkz/staff-engineer-mode), and thin SaaS install wrappers remain reference-only.",
+  "notes": "Repository organization, verification patterns, category/industry overlays, and machine-readable endpoint schema were adapted from this MIT-licensed source.",
+  "last_verified": "2026-12-17"
+}

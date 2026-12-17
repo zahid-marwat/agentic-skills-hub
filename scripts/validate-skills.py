@@ -1,10 +1,9 @@
-"""Validate skill layout, metadata, attribution, and internal markdown links."""
+"""Validate skill layout, frontmatter, metadata, delegation guide, and internal links."""
 
 from __future__ import annotations
 
 import json
 import re
-import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -29,9 +28,48 @@ REQUIRED_FIELDS = {
 }
 
 
+def validate_frontmatter_and_heading(skill_file: Path) -> list[str]:
+    """Verify SKILL.md starts with YAML frontmatter and contains an H1 heading."""
+    errors: list[str] = []
+    lines = skill_file.read_text(encoding="utf-8").splitlines()
+    rel = skill_file.relative_to(ROOT)
+    if not lines or lines[0].strip() != "---":
+        return [f"{rel}: SKILL.md must start with '---' frontmatter delimiter"]
+    end_idx = None
+    for idx, line in enumerate(lines[1:], 1):
+        if line.strip() == "---":
+            end_idx = idx
+            break
+    if end_idx is None:
+        return [f"{rel}: SKILL.md missing closing '---' frontmatter delimiter"]
+    frontmatter = "\n".join(lines[1:end_idx])
+    for key in ("name", "description"):
+        if not re.search(rf"^{key}\s*:", frontmatter, re.MULTILINE):
+            errors.append(f"{rel}: frontmatter missing required '{key}' field")
+    body = "\n".join(lines[end_idx + 1 :])
+    if not re.search(r"^#\s+\S+", body, re.MULTILINE):
+        errors.append(f"{rel}: body missing H1 heading")
+    return errors
+
+
 def validate_links(markdown_path: Path) -> list[str]:
+    """Check relative markdown links while skipping fenced code blocks."""
     errors = []
+    in_fence = False
+    fence_marker = ""
     for line_number, line in enumerate(markdown_path.read_text(encoding="utf-8").splitlines(), 1):
+        stripped = line.lstrip()
+        if stripped.startswith(("```", "~~~")):
+            marker = stripped[:3]
+            if not in_fence:
+                in_fence = True
+                fence_marker = marker
+            elif marker == fence_marker:
+                in_fence = False
+                fence_marker = ""
+            continue
+        if in_fence:
+            continue
         for target in re.findall(r"\]\(([^)#]+)(?:#[^)]+)?\)", line):
             if target.startswith(("http://", "https://", "mailto:")):
                 continue
@@ -44,14 +82,15 @@ def validate_links(markdown_path: Path) -> list[str]:
 def main() -> int:
     errors: list[str] = []
     identifiers: set[str] = set()
-    for skill_dir in sorted(path for path in SKILLS_DIR.rglob("*") if path.is_dir()):
-        if not (skill_dir / "SKILL.md").exists() and not (skill_dir / "metadata.json").exists():
-            continue
+    for skill_dir in sorted(path for path in SKILLS_DIR.iterdir() if path.is_dir()):
         skill_file = skill_dir / "SKILL.md"
         metadata_file = skill_dir / "metadata.json"
+        use_file = skill_dir / "USE_INSTRUCTIONS.md"
         if not skill_file.exists() or not metadata_file.exists():
             errors.append(f"{skill_dir.relative_to(ROOT)}: requires SKILL.md and metadata.json")
             continue
+        if not use_file.exists():
+            errors.append(f"{skill_dir.relative_to(ROOT)}: requires USE_INSTRUCTIONS.md")
         try:
             metadata = json.loads(metadata_file.read_text(encoding="utf-8"))
         except json.JSONDecodeError as exc:
@@ -84,7 +123,10 @@ def main() -> int:
             errors.append(
                 f"{metadata_file.relative_to(ROOT)}: only Approved skills may be included"
             )
+        errors.extend(validate_frontmatter_and_heading(skill_file))
         errors.extend(validate_links(skill_file))
+        if use_file.exists():
+            errors.extend(validate_links(use_file))
 
     if errors:
         print("\n".join(f"ERROR: {error}" for error in errors))

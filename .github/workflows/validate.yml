@@ -5,15 +5,29 @@ on:
     paths:
       - "skills/**"
       - "scripts/**"
-      - "skills-index.json"
+      - "categories/**"
+      - "industries/**"
+      - "CATALOG.md"
       - "SKILLS_INDEX.md"
+      - "skills.json"
+      - "skills-index.json"
+      - "codex.json"
+      - "openclaw.json"
+      - "llms.txt"
       - ".github/workflows/validate.yml"
   pull_request:
     paths:
       - "skills/**"
       - "scripts/**"
-      - "skills-index.json"
+      - "categories/**"
+      - "industries/**"
+      - "CATALOG.md"
       - "SKILLS_INDEX.md"
+      - "skills.json"
+      - "skills-index.json"
+      - "codex.json"
+      - "openclaw.json"
+      - "llms.txt"
       - ".github/workflows/validate.yml"
 
 jobs:
@@ -26,4 +40,4 @@ jobs:
           python-version: "3.x"
       - run: python scripts/validate-skills.py
       - run: python scripts/build-index.py
-      - run: git diff --exit-code -- SKILLS_INDEX.md skills-index.json
+      - run: git diff --exit-code -- CATALOG.md SKILLS_INDEX.md skills.json skills-index.json codex.json openclaw.json llms.txt categories industries

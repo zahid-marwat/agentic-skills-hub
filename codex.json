@@ -1,0 +1,32 @@
+{
+  "name": "Agentic Skills Hub Codex Manifest",
+  "description": "Machine-readable index for coding agents needing verified skill instructions and cross-agent delegation guides.",
+  "schema_version": "1.2",
+  "last_verified": "2026-12-17",
+  "repository": "https://github.com/zahid-marwat/agentic-skills-hub",
+  "skill_directory": "skills/<slug>/SKILL.md",
+  "delegation_guide": "skills/<slug>/USE_INSTRUCTIONS.md",
+  "catalog": {
+    "total": 19,
+    "security_reviewed": 19,
+    "categories": [
+      "Code Quality & Review",
+      "Developer Tools",
+      "Frontend & UI Design",
+      "Runbooks & Diagnostics",
+      "Security & Verification",
+      "Templates & Workflows"
+    ]
+  },
+  "usage": {
+    "search": "python scripts/search-skills.py <query>",
+    "install": "git clone https://github.com/zahid-marwat/agentic-skills-hub.git && cp -R agentic-skills-hub/skills/<slug> ~/.codex/skills/<slug>"
+  },
+  "endpoints": {
+    "skills_json": "https://github.com/zahid-marwat/agentic-skills-hub/blob/main/skills.json",
+    "skills_index_json": "https://github.com/zahid-marwat/agentic-skills-hub/blob/main/skills-index.json",
+    "codex_json": "https://github.com/zahid-marwat/agentic-skills-hub/blob/main/codex.json",
+    "openclaw_json": "https://github.com/zahid-marwat/agentic-skills-hub/blob/main/openclaw.json",
+    "llms_txt": "https://github.com/zahid-marwat/agentic-skills-hub/blob/main/llms.txt"
+  }
+}

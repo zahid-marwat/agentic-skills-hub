@@ -1,0 +1,31 @@
+{
+  "name": "concept-to-story",
+  "display_name": "Concept to Story",
+  "description": "Teach technical concepts from user-provided PDFs or texts through source-grounded stories, memory anchors, analogy boundaries, and recall checks.",
+  "category": "Templates & Workflows",
+  "tags": [
+    "education",
+    "pedagogy",
+    "storytelling",
+    "learning",
+    "pdf"
+  ],
+  "framework": "Codex",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/skills",
+  "upstream_source": "https://github.com/autoloading8822/concept-to-story-skill",
+  "original_path": "skills/concept-to-story",
+  "author": "autoloading8822",
+  "license": "MIT",
+  "source_commit": "1bf95e16258078260731afaee092386a32e54b8e",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Codex",
+    "Claude Code",
+    "Cursor",
+    "Gemini CLI"
+  ],
+  "admission_status": "Approved"
+}

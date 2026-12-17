@@ -13,12 +13,28 @@ env/
 .mypy_cache/
 .ruff_cache/
 
+# Node.js / JS tooling
+node_modules/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
 # Coverage and build output
 .coverage
 htmlcov/
 build/
 dist/
 *.egg-info/
+
+# Skill runtime state & local ledgers
+.gauntlet/
+.hallmark/
+.ralph/
+.agent-skills/
+*.sqlite
+*.sqlite3
+*.db
 
 # Editors and OS files
 .vscode/*
@@ -27,10 +43,14 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+desktop.ini
 *.swp
+~$*
 
 # Local generated or temporary files
 .cache/
 tmp/
 temp/
+*.tmp
+*.bak
 *.log

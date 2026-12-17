@@ -1,0 +1,28 @@
+name: Security scan
+
+on:
+  push:
+    paths:
+      - "skills/**"
+      - "verification/**"
+      - "scripts/security_scan.py"
+      - "scripts/test_security_patterns.py"
+      - ".github/workflows/security-scan.yml"
+  pull_request:
+    paths:
+      - "skills/**"
+      - "verification/**"
+      - "scripts/security_scan.py"
+      - "scripts/test_security_patterns.py"
+      - ".github/workflows/security-scan.yml"
+
+jobs:
+  security-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python scripts/test_security_patterns.py
+      - run: python scripts/security_scan.py skills --github-annotations --quiet

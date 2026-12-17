@@ -1,0 +1,22 @@
+{
+  "name": "Agentic Skills Hub OpenClaw Manifest",
+  "description": "Discovery manifest for OpenClaw and multi-agent runtimes.",
+  "schema_version": "1.2",
+  "last_verified": "2026-12-17",
+  "repository": "https://github.com/zahid-marwat/agentic-skills-hub",
+  "catalog": {
+    "total": 19,
+    "security_reviewed": 19,
+    "categories": 6
+  },
+  "install": {
+    "manual": "git clone https://github.com/zahid-marwat/agentic-skills-hub.git && cp -R agentic-skills-hub/skills/<slug> ~/.agent-skills/<slug>"
+  },
+  "endpoints": {
+    "skills_json": "https://github.com/zahid-marwat/agentic-skills-hub/blob/main/skills.json",
+    "skills_index_json": "https://github.com/zahid-marwat/agentic-skills-hub/blob/main/skills-index.json",
+    "codex_json": "https://github.com/zahid-marwat/agentic-skills-hub/blob/main/codex.json",
+    "openclaw_json": "https://github.com/zahid-marwat/agentic-skills-hub/blob/main/openclaw.json",
+    "llms_txt": "https://github.com/zahid-marwat/agentic-skills-hub/blob/main/llms.txt"
+  }
+}

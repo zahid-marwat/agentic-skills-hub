@@ -1,0 +1,31 @@
+{
+  "name": "autonomous-session-workflow",
+  "display_name": "Autonomous Session Workflow",
+  "description": "5-phase repeatable structure for autonomous agent sessions: context-load, tiered work-selection, coordination claim, execute, and persist-learning.",
+  "category": "Templates & Workflows",
+  "tags": [
+    "autonomous",
+    "workflow",
+    "session-management",
+    "orchestration"
+  ],
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/skills",
+  "upstream_source": "https://github.com/agentskillexchange/skills/pull/15",
+  "original_path": "skills/autonomous-session-workflow",
+  "author": "Agent Skill Exchange contributors (PR #15)",
+  "license": "MIT",
+  "source_commit": "1bf95e16258078260731afaee092386a32e54b8e",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

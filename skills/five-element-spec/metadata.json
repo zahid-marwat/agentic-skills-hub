@@ -1,0 +1,31 @@
+{
+  "name": "five-element-spec",
+  "display_name": "Five-Element Spec: Scope Before Coding",
+  "description": "Translate a vague request or GitHub issue into a concrete, testable spec (problem, scope, acceptance criteria, edge cases, success criterion) before coding.",
+  "category": "Templates & Workflows",
+  "tags": [
+    "specification",
+    "planning",
+    "scoping",
+    "acceptance-criteria"
+  ],
+  "framework": "Claude Code",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/skills",
+  "upstream_source": "https://github.com/agentskillexchange/skills/pull/13",
+  "original_path": "skills/five-element-spec",
+  "author": "Agent Skill Exchange contributors (PR #13)",
+  "license": "MIT",
+  "source_commit": "1bf95e16258078260731afaee092386a32e54b8e",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

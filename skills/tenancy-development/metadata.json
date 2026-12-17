@@ -1,0 +1,32 @@
+{
+  "name": "tenancy-development",
+  "display_name": "Stancl Tenancy v3 — Multi-Tenant Laravel",
+  "description": "Build multi-tenant Laravel SaaS applications with stancl/tenancy v3, covering tenant identification, isolation, queues, testing, and production gotchas.",
+  "category": "Developer Tools",
+  "tags": [
+    "laravel",
+    "php",
+    "multi-tenancy",
+    "saas",
+    "backend"
+  ],
+  "framework": "Claude Code",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/skills",
+  "upstream_source": "https://github.com/Xyntax01/tenancy-development",
+  "original_path": "skills/tenancy-development",
+  "author": "Xyntax01",
+  "license": "MIT",
+  "source_commit": "1bf95e16258078260731afaee092386a32e54b8e",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}
