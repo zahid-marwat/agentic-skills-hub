@@ -12,9 +12,9 @@ Curated, verified, and attribution-backed library of reusable AI agent skills.
 
 ## Catalog summary
 
-- Approved skills: 19
-- Security reviewed skills: 19
-- Categories: 6
+- Approved skills: 58
+- Security reviewed skills: 58
+- Categories: 10
 
 ## Skill layout
 

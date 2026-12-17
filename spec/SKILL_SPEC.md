@@ -20,6 +20,13 @@ skills/
 
 `<slug>` must be lowercase `kebab-case` (`^[a-z0-9]+(?:-[a-z0-9]+)*$`) and match both the directory name and `metadata.json`'s `name` field.
 
+## Naming Conventions
+
+All skill slugs must be self-explanatory and consistent across the catalog:
+- Use descriptive `<domain>-<capability>` or `<verb>-<noun>` lowercase kebab-case (2–4 words), such as `git-worktree-cleanup`, `sast-security-scanning`, or `neon-postgres-patterns`.
+- Never use numeric prefixes (`00-*`), duplicated words (`accessibility-*-accessibility-*`), cryptic internal codenames, or client/author branding suffixes (`*-claude-skill`, `*-skill`, `*-devsec`, `*-yylo`).
+- Keep original upstream project names or aliases in `metadata.json`'s `display_name` when helpful.
+
 ## `SKILL.md` Format
 
 `SKILL.md` starts with YAML frontmatter (`name` and `description` required; `slug`, `category`, `framework`, `verification`, `source` recommended) followed by a Markdown body with an H1 heading, workflow, constraints, verification steps, and a link to `[USE_INSTRUCTIONS.md](USE_INSTRUCTIONS.md)`.

@@ -1,0 +1,31 @@
+{
+  "name": "github-actions-cicd",
+  "display_name": "GitHub Actions CI/CD Workflows",
+  "description": "Build, test, and deploy applications using GitHub Actions workflows.",
+  "category": "DevOps, Cloud & Infrastructure",
+  "tags": [
+    "github-actions",
+    "cicd",
+    "automation",
+    "workflows"
+  ],
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/agentic-awesome-skills",
+  "upstream_source": "https://github.com/BagelHole/DevOps-Security-Agent-Skills",
+  "original_path": "skills/github-actions",
+  "author": "BagelHole Contributors",
+  "license": "MIT",
+  "source_commit": "ec0254763ac8d61a810899fe8d961c1ac01215e8",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

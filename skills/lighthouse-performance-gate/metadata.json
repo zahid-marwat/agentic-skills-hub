@@ -1,0 +1,32 @@
+{
+  "name": "lighthouse-performance-gate",
+  "display_name": "Lighthouse Performance Gate",
+  "description": "Add a portable Lighthouse CI gate for production frontend builds with Core Web Vitals budgets, category floors, median runs, and CI artifacts.",
+  "category": "Frontend & UI Design",
+  "tags": [
+    "lighthouse",
+    "core-web-vitals",
+    "lcp",
+    "cls",
+    "performance"
+  ],
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/agentic-awesome-skills",
+  "upstream_source": "https://github.com/stareezy-1/frontend-architecture-skill",
+  "original_path": "skills/frontend-lighthouse",
+  "author": "stareezy-1",
+  "license": "MIT",
+  "source_commit": "ec0254763ac8d61a810899fe8d961c1ac01215e8",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

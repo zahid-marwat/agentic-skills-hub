@@ -1,0 +1,31 @@
+{
+  "name": "ui-baseline-standards",
+  "display_name": "UI Baseline Standards",
+  "description": "Quickly deslop UI code by fixing spacing, hierarchy, typography, and small layout issues. Use when the interface needs a fast cleanup or polish pass.",
+  "category": "Frontend & UI Design",
+  "tags": [
+    "ui",
+    "tailwind",
+    "accessibility",
+    "layout"
+  ],
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/agentic-awesome-skills",
+  "upstream_source": "https://github.com/ibelick/ui-skills",
+  "original_path": "skills/baseline-ui",
+  "author": "ibelick",
+  "license": "MIT",
+  "source_commit": "ec0254763ac8d61a810899fe8d961c1ac01215e8",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "context-fundamentals",
+  "display_name": "Context Fundamentals",
+  "description": "Context is the complete state available to a language model at inference time. It includes everything the model can attend to when generating responses: system instructions, tool.",
+  "category": "AI, Agents & Context Engineering",
+  "tags": [
+    "context-engineering",
+    "llm",
+    "prompting",
+    "agents"
+  ],
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/agentic-awesome-skills",
+  "upstream_source": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "original_path": "skills/context-fundamentals",
+  "author": "Muratcan Koylan",
+  "license": "MIT",
+  "source_commit": "ec0254763ac8d61a810899fe8d961c1ac01215e8",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

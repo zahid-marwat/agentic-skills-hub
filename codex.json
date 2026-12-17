@@ -7,15 +7,19 @@
   "skill_directory": "skills/<slug>/SKILL.md",
   "delegation_guide": "skills/<slug>/USE_INSTRUCTIONS.md",
   "catalog": {
-    "total": 19,
-    "security_reviewed": 19,
+    "total": 58,
+    "security_reviewed": 58,
     "categories": [
+      "AI, Agents & Context Engineering",
+      "Backend, APIs & Databases",
       "Code Quality & Review",
+      "DevOps, Cloud & Infrastructure",
       "Developer Tools",
       "Frontend & UI Design",
       "Runbooks & Diagnostics",
       "Security & Verification",
-      "Templates & Workflows"
+      "Templates & Workflows",
+      "Testing & Quality Assurance"
     ]
   },
   "usage": {

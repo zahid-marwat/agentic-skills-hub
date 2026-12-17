@@ -1,0 +1,9 @@
+{
+  "name": "Agentic Awesome Skills",
+  "repository": "https://github.com/walidboulanouar/agentic-awesome-skills",
+  "source_commit": "ec0254763ac8d61a810899fe8d961c1ac01215e8",
+  "license": "Mixed: code/tooling MIT, original docs CC-BY-4.0; third-party skills carry upstream licenses (MIT, Apache-2.0, BSD-3-Clause, CC-BY-SA-4.0, or unverified).",
+  "redistribution_status": "Selective intake completed: 39 substantive, security-cleared skills from verified MIT, Apache-2.0, and CC-BY-4.0 sources imported with normalized kebab-case naming. CC-BY-SA-4.0 (e.g. trailofbits/skills), unverified/NOASSERTION/NONE license repos, and generic stub entries remain excluded.",
+  "notes": "Imported skills were normalized to Agentic Skills Hub naming conventions (<domain>-<capability>) and categorized into 10 canonical categories.",
+  "last_verified": "2026-12-17"
+}

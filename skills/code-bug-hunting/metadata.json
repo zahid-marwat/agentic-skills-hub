@@ -1,0 +1,31 @@
+{
+  "name": "code-bug-hunting",
+  "display_name": "Code Bug Hunting & Triage",
+  "description": "Find bugs, security vulnerabilities, and code quality issues in local branch changes. Use when asked to review changes, find bugs, security review, or audit code on the current branch.",
+  "category": "Testing & Quality Assurance",
+  "tags": [
+    "bug-hunting",
+    "security",
+    "static-analysis",
+    "code-audit"
+  ],
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/agentic-awesome-skills",
+  "upstream_source": "https://github.com/getsentry/skills",
+  "original_path": "skills/find-bugs",
+  "author": "Sentry",
+  "license": "Apache-2.0",
+  "source_commit": "ec0254763ac8d61a810899fe8d961c1ac01215e8",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

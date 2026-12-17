@@ -1,0 +1,32 @@
+{
+  "name": "anti-slop-web-design",
+  "description": "Design skill for websites and new pages that look designed, not generated. Enforces an anti-AI-slop floor, design tokens, and fifty distinct visual themes.",
+  "category": "Frontend & UI Design",
+  "tags": [
+    "ui",
+    "design",
+    "anti-ai-slop",
+    "themes",
+    "typography",
+    "css"
+  ],
+  "source_repository": "https://github.com/zahid-marwat/hallmark",
+  "original_path": "skills/hallmark",
+  "author": "Together AI",
+  "license": "MIT",
+  "source_commit": "de4999e0cd7a7a41df0b4e6903fa02fe9f1492a8",
+  "date_added": "2026-11-05",
+  "last_verified": "2026-11-05",
+  "adapted": false,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode"
+  ],
+  "admission_status": "Approved",
+  "display_name": "Anti-Slop Web Design (Hallmark)",
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "batch-refactor-orchestration",
+  "display_name": "Batch Refactor Orchestration",
+  "description": "Plan and execute large refactors with dependency-aware work packets and parallel analysis.",
+  "category": "Code Quality & Review",
+  "tags": [
+    "refactoring",
+    "codemod",
+    "batch",
+    "migration"
+  ],
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/agentic-awesome-skills",
+  "upstream_source": "https://github.com/Dimillian/Skills",
+  "original_path": "skills/orchestrate-batch-refactor",
+  "author": "Dimillian",
+  "license": "MIT",
+  "source_commit": "ec0254763ac8d61a810899fe8d961c1ac01215e8",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "neon-postgres-patterns",
+  "display_name": "Neon Serverless Postgres Patterns",
+  "description": "Neon is a serverless Postgres platform that separates compute and storage to offer autoscaling, branching, instant restore, and scale-to-zero. It's fully compatible with Postgres and.",
+  "category": "Backend, APIs & Databases",
+  "tags": [
+    "postgres",
+    "neon",
+    "serverless",
+    "database"
+  ],
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/agentic-awesome-skills",
+  "upstream_source": "https://github.com/neondatabase/agent-skills",
+  "original_path": "skills/using-neon",
+  "author": "Neon",
+  "license": "Apache-2.0",
+  "source_commit": "ec0254763ac8d61a810899fe8d961c1ac01215e8",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

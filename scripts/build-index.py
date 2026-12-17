@@ -17,12 +17,16 @@ COLLECTIONS_FILE = ROOT / "scripts" / "industry-collections.json"
 REPO_URL = "https://github.com/zahid-marwat/agentic-skills-hub"
 
 CATEGORY_META = {
-    "Code Quality & Review": ("✅", "Skeptical diff reviews, adversarial audits, multi-lens checks, and pre-landing gates."),
-    "Frontend & UI Design": ("🎨", "Anti-AI-slop design floors, design intelligence catalogs, UI critiques, and React accessibility."),
-    "Developer Tools": ("🛠️", "Git worktree hygiene, framework architecture patterns, and developer workflow helpers."),
-    "Runbooks & Diagnostics": ("📋", "Deterministic debugging playbooks, root-cause isolation, and diagnostic checklists."),
-    "Security & Verification": ("🛡️", "Trust-boundary secure coding, defensive validation, and verification gates."),
+    "AI, Agents & Context Engineering": ("🧠", "Context window engineering, multi-agent orchestration, tool design, memory systems, and RAG."),
+    "Backend, APIs & Databases": ("🗄️", "API design, rate limiting, PostgreSQL, Redis, Drizzle migrations, and secure object storage."),
+    "Code Quality & Review": ("✅", "Skeptical diff reviews, adversarial audits, multi-lens checks, simplification, and pre-landing gates."),
+    "Developer Tools": ("🛠️", "Git worktree hygiene, conventional commits, and framework architecture patterns."),
+    "DevOps, Cloud & Infrastructure": ("☁️", "Docker Compose, Kubernetes, ArgoCD GitOps, GitHub Actions CI/CD, DevContainers, and monitoring."),
+    "Frontend & UI Design": ("🎨", "Anti-AI-slop design floors, design systems, UI critiques, motion performance, and accessibility."),
+    "Runbooks & Diagnostics": ("📋", "Deterministic debugging playbooks, incident response, and operational runbooks."),
+    "Security & Verification": ("🛡️", "Trust-boundary secure coding, SAST, dependency scanning, and STRIDE threat modeling."),
     "Templates & Workflows": ("📄", "Autonomous session orchestration, scoping specs, progressive disclosure, and triage workflows."),
+    "Testing & Quality Assurance": ("🧪", "DevTools browser verification, Playwright QA automation, bug hunting, and pre-release checks."),
 }
 
 

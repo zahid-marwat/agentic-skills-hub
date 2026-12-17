@@ -6,15 +6,15 @@
 
 [![Validation](https://github.com/zahid-marwat/agentic-skills-hub/actions/workflows/validate.yml/badge.svg)](https://github.com/zahid-marwat/agentic-skills-hub/actions/workflows/validate.yml)
 [![Security Scan](https://github.com/zahid-marwat/agentic-skills-hub/actions/workflows/security-scan.yml/badge.svg)](https://github.com/zahid-marwat/agentic-skills-hub/actions/workflows/security-scan.yml)
-![Skills](https://img.shields.io/badge/skills-19-6366f1?style=flat-square)
-![Categories](https://img.shields.io/badge/categories-6-0ea5e9?style=flat-square)
-![Collections](https://img.shields.io/badge/collections-5-14b8a6?style=flat-square)
-![Security Reviewed](https://img.shields.io/badge/security--reviewed-19-10b981?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-58-6366f1?style=flat-square)
+![Categories](https://img.shields.io/badge/categories-10-0ea5e9?style=flat-square)
+![Collections](https://img.shields.io/badge/collections-7-14b8a6?style=flat-square)
+![Security Reviewed](https://img.shields.io/badge/security--reviewed-58-10b981?style=flat-square)
 [![License: MIT](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
 
 **[Catalog](CATALOG.md) · [Categories](categories/README.md) · [Workflow Collections](industries/README.md) · [Skill Spec](spec/SKILL_SPEC.md) · [Verification](verification/README.md) · [Contributing](CONTRIBUTING.md)**
 
-*19 approved skills · 6 categories · 5 workflow collections · Every skill includes `SKILL.md`, `metadata.json`, and `USE_INSTRUCTIONS.md`*
+*58 approved skills · 10 categories · 7 workflow collections · Every skill includes `SKILL.md`, `metadata.json`, and `USE_INSTRUCTIONS.md`*
 
 </div>
 
@@ -25,7 +25,7 @@
 **Agentic Skills Hub** is an open, curated library of reusable, production-ready skills for AI coding agents and orchestrators (Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, and OpenClaw).
 
 Unlike unverified prompt dumps, every skill in this hub:
-- Lives in a portable `skills/<slug>/` directory following the [Agent Skill Specification](spec/SKILL_SPEC.md).
+- Lives in a clean, standardized `skills/<slug>/` directory using descriptive `<domain>-<capability>` naming (see [Skill Specification](spec/SKILL_SPEC.md)).
 - Includes a dedicated **`USE_INSTRUCTIONS.md`** telling other agents or conversations exact triggers, required inputs, subagent prompt templates, and caller verification checklists.
 - Carries verifiable provenance and license evidence in **`metadata.json`** (see [Intake Policy](docs/skill-intake-policy.md)).
 - Passes automated schema validation and regex-based security pattern scanning ([`verification/`](verification/README.md)).
@@ -41,12 +41,12 @@ cd agentic-skills-hub
 
 # Search by keyword, category, tag, or framework
 python scripts/search-skills.py review
-python scripts/search-skills.py --category "Frontend & UI Design"
+python scripts/search-skills.py --category "AI, Agents & Context Engineering"
 python scripts/search-skills.py --tag security
 python scripts/search-skills.py --framework Codex
 
 # Install a skill into your agent's discovery path
-cp -R skills/gauntlet ~/.agent-skills/gauntlet
+cp -R skills/adversarial-code-audit ~/.agent-skills/adversarial-code-audit
 ```
 
 For multi-agent delegation, pass the skill's `USE_INSTRUCTIONS.md` alongside `SKILL.md` to your orchestrator or subagent runner. See [Installing Skills](docs/installing-skills.md) for platform notes.
@@ -55,7 +55,7 @@ For multi-agent delegation, pass the skill's `USE_INSTRUCTIONS.md` alongside `SK
 
 ## Featured Skill
 
-**[Gauntlet](skills/gauntlet/)** — Evidence-driven adversarial review and bounded root-cause repair of code, designs, APIs, infrastructure, and agent workflows, complete with 8 domain lenses, templates, and a standard-library Python SQLite ledger.
+**[Adversarial Code Audit (Gauntlet)](skills/adversarial-code-audit/)** — Evidence-driven adversarial review and bounded root-cause repair of code, designs, APIs, infrastructure, and agent workflows, complete with 8 domain lenses, templates, and a standard-library Python SQLite ledger.
 
 ---
 
@@ -65,11 +65,13 @@ Curated cross-cutting skill bundles built from [`scripts/industry-collections.js
 
 | | Collection | Picks | Summary |
 |---|---|:---:|---|
-| ✅ | [**Code Review, Adversarial Audit & QA**](industries/code-review-and-qa.md) | 5 | Skeptical diff reviews, multi-lens audits, red-team falsification, pre-landing checks, and self-push verification gates. |
-| 🎨 | [**Frontend Craft, Design Systems & Accessibility**](industries/frontend-design-systems.md) | 4 | Anti-AI-slop design floors, curated visual themes, design intelligence catalogs, UI critiques, and React WCAG accessibility. |
-| 🤖 | [**Autonomous Agents & Spec-Driven Engineering**](industries/autonomous-agent-workflows.md) | 4 | Multi-phase autonomous session loops, ticket-queue verification, five-element scoping specs, and progressive context optimization. |
-| 🛡️ | [**Security Hygiene, Diagnostics & Developer Ops**](industries/security-ops-and-diagnostics.md) | 4 | Trust-boundary secure coding, deterministic debugging, safe Git worktree cleanup, and multi-tenant architecture patterns. |
-| 📚 | [**Technical Learning & Product Feedback Triage**](industries/knowledge-and-triage.md) | 2 | Source-grounded pedagogy for dense technical material and structured P0-P3 triage of public customer review data. |
+| 🧠 | [**AI Agents & Context Engineering**](industries/ai-agents-and-context-engineering.md) | 9 | Context budgets, degradation mitigation, multi-agent topologies, tool schemas, memory stores, RAG, and agent evaluation. |
+| ✅ | [**Code Review, Adversarial Audit & Testing**](industries/code-review-and-qa.md) | 11 | Skeptical diff reviews, adversarial audits, multi-lens passes, simplification, bug hunting, and browser QA verification. |
+| 🗄️ | [**Backend, APIs & Database Engineering**](industries/backend-and-data-engineering.md) | 8 | GraphQL API design, Postgres tuning, Neon serverless, Drizzle migration conflicts, Redis caching, rate limiting, and secure uploads. |
+| ☁️ | [**DevOps, Cloud, SRE & Diagnostics**](industries/devops-cloud-and-sre.md) | 11 | DevContainers, GitHub Actions CI/CD, Docker Compose, Kubernetes, ArgoCD GitOps, Prometheus/Grafana, incidents, and runbooks. |
+| 🎨 | [**Frontend Craft, Performance & Accessibility**](industries/frontend-design-systems.md) | 9 | Anti-AI-slop design floors, UI critiques, design systems, Core Web Vitals, motion performance, and WCAG accessibility. |
+| 🛡️ | [**Security Engineering & Threat Modeling**](industries/security-and-compliance-ops.md) | 4 | Trust-boundary secure coding, SAST scanning, dependency CVE auditing, and STRIDE threat modeling. |
+| 🤖 | [**Autonomous Workflows, Specs & Learning**](industries/autonomous-agent-workflows.md) | 6 | Autonomous session orchestration, ticket-queue loops, five-element specs, progressive docs disclosure, storytelling, and review triage. |
 
 See [industries/README.md](industries/README.md) for the full collections index.
 
@@ -79,37 +81,41 @@ See [industries/README.md](industries/README.md) for the full collections index.
 
 | | Category | Skills | Description |
 |---|---|:---:|---|
-| ✅ | [**Code Quality & Review**](categories/code-quality-review/) | **5** | Skeptical diff reviews, adversarial audits, multi-lens checks, and pre-landing gates. |
+| 🧠 | [**AI, Agents & Context Engineering**](categories/ai-agents-context-engineering/) | **9** | Context window engineering, multi-agent orchestration, tool design, memory systems, and RAG. |
+| 🎨 | [**Frontend & UI Design**](categories/frontend-ui-design/) | **9** | Anti-AI-slop design floors, design systems, UI critiques, motion performance, and accessibility. |
+| ✅ | [**Code Quality & Review**](categories/code-quality-review/) | **7** | Skeptical diff reviews, adversarial audits, multi-lens checks, simplification, and pre-landing gates. |
+| 🗄️ | [**Backend, APIs & Databases**](categories/backend-apis-databases/) | **7** | API design, rate limiting, PostgreSQL, Redis, Drizzle migrations, and secure object storage. |
+| ☁️ | [**DevOps, Cloud & Infrastructure**](categories/devops-cloud-infrastructure/) | **6** | Docker Compose, Kubernetes, ArgoCD GitOps, GitHub Actions CI/CD, DevContainers, and monitoring. |
 | 📄 | [**Templates & Workflows**](categories/templates-workflows/) | **6** | Autonomous session orchestration, scoping specs, progressive disclosure, and triage workflows. |
-| 🎨 | [**Frontend & UI Design**](categories/frontend-ui-design/) | **4** | Anti-AI-slop design floors, design intelligence catalogs, UI critiques, and React accessibility. |
-| 🛠️ | [**Developer Tools**](categories/developer-tools/) | **2** | Git worktree hygiene, framework architecture patterns, and developer workflow helpers. |
-| 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | **1** | Deterministic debugging playbooks, root-cause isolation, and diagnostic checklists. |
-| 🛡️ | [**Security & Verification**](categories/security-verification/) | **1** | Trust-boundary secure coding, defensive validation, and verification gates. |
+| 🧪 | [**Testing & Quality Assurance**](categories/testing-quality-assurance/) | **4** | DevTools browser verification, Playwright QA automation, bug hunting, and pre-release checks. |
+| 🛡️ | [**Security & Verification**](categories/security-verification/) | **4** | Trust-boundary secure coding, SAST, dependency scanning, and STRIDE threat modeling. |
+| 📋 | [**Runbooks & Diagnostics**](categories/runbooks-diagnostics/) | **3** | Deterministic debugging playbooks, incident response, and operational runbooks. |
+| 🛠️ | [**Developer Tools**](categories/developer-tools/) | **3** | Git worktree hygiene, conventional commits, and framework architecture patterns. |
 
 ---
 
-## Recently Added & Featured Skills
+## Highlighted Skills
 
 | Skill | Category | What it helps with | Guide |
-|---|---|---|--- |
-| [Gauntlet](skills/gauntlet/) | Code Quality & Review | Adversarial review and bounded root-cause repair with 8 domain lenses and SQLite ledger | [Use](skills/gauntlet/USE_INSTRUCTIONS.md) |
-| [Multi-Lens Review](skills/multi-lens-review/) | Code Quality & Review | Three-pass PR review (correctness, security, test coverage) with deduplication | [Use](skills/multi-lens-review/USE_INSTRUCTIONS.md) |
-| [Pre-Landing Self-Review](skills/pre-landing-review/) | Code Quality & Review | Pre-commit checklist for edge cases, error paths, tests, and smoke checks | [Use](skills/pre-landing-review/USE_INSTRUCTIONS.md) |
-| [Self-Push](skills/self-push/) | Code Quality & Review | Lazy-check quality gate forcing root-cause verification before submission | [Use](skills/self-push/USE_INSTRUCTIONS.md) |
-| [Autonomous Session Workflow](skills/autonomous-session-workflow/) | Templates & Workflows | 5-phase repeatable structure for unattended autonomous agent runs | [Use](skills/autonomous-session-workflow/USE_INSTRUCTIONS.md) |
-| [Five-Element Spec](skills/five-element-spec/) | Templates & Workflows | Scope vague issues into testable acceptance criteria before coding | [Use](skills/five-element-spec/USE_INSTRUCTIONS.md) |
-| [Progressive Disclosure](skills/progressive-disclosure/) | Templates & Workflows | Split bloated docs into slim indexes + detail directories (40-60% token savings) | [Use](skills/progressive-disclosure/USE_INSTRUCTIONS.md) |
-| [Ralph Loop](skills/ralph-loop/) | Templates & Workflows | Self-verifying ticket-queue agent loop with external verification gates | [Use](skills/ralph-loop/USE_INSTRUCTIONS.md) |
-| [Clean Closed Issue Worktrees](skills/clean-closed-issue-worktrees/) | Developer Tools | Safe scan-confirm-execute cleanup of Git worktrees tied to closed issues | [Use](skills/clean-closed-issue-worktrees/USE_INSTRUCTIONS.md) |
-| [Hallmark](skills/hallmark/) | Frontend & UI Design | Anti-AI-slop design system with 50 themes and mechanical `sloplint.mjs` linter | [Use](skills/hallmark/USE_INSTRUCTIONS.md) |
+|---|---|---|---|
+| [Context Fundamentals](skills/context-fundamentals/) | AI, Agents & Context Engineering | Design and audit agent context architecture to prevent context bloat | [Use](skills/context-fundamentals/USE_INSTRUCTIONS.md) |
+| [Multi-Agent Patterns](skills/multi-agent-patterns/) | AI, Agents & Context Engineering | Supervisor, swarm, and isolated-context subagent handoff patterns | [Use](skills/multi-agent-patterns/USE_INSTRUCTIONS.md) |
+| [Adversarial Code Audit](skills/adversarial-code-audit/) | Code Quality & Review | Red-team adversarial review and bounded root-cause repair with SQLite ledger | [Use](skills/adversarial-code-audit/USE_INSTRUCTIONS.md) |
+| [Drizzle Migration Conflicts](skills/drizzle-migration-conflicts/) | Backend, APIs & Databases | Read-only structural migration validation and journal conflict resolution | [Use](skills/drizzle-migration-conflicts/USE_INSTRUCTIONS.md) |
+| [Kubernetes Operations](skills/kubernetes-operations/) | DevOps, Cloud & Infrastructure | Deployment health, probes, autoscaling, and safe rollout strategies | [Use](skills/kubernetes-operations/USE_INSTRUCTIONS.md) |
+| [DevTools Browser Testing](skills/devtools-browser-testing/) | Testing & Quality Assurance | Live browser verification via Chrome DevTools checks and viewport audits | [Use](skills/devtools-browser-testing/USE_INSTRUCTIONS.md) |
+| [STRIDE Threat Modeling](skills/stride-threat-modeling/) | Security & Verification | Structured STRIDE threat modeling across trust boundaries and data flows | [Use](skills/stride-threat-modeling/USE_INSTRUCTIONS.md) |
+| [Anti-Slop Web Design](skills/anti-slop-web-design/) | Frontend & UI Design | Anti-AI-slop design system with 50 themes and mechanical `sloplint.mjs` linter | [Use](skills/anti-slop-web-design/USE_INSTRUCTIONS.md) |
+| [Incident Response Management](skills/incident-response-management/) | Runbooks & Diagnostics | Severity triage, mitigation coordination, and blameless postmortems | [Use](skills/incident-response-management/USE_INSTRUCTIONS.md) |
+| [Git Worktree Cleanup](skills/git-worktree-cleanup/) | Developer Tools | Safe scan-confirm-execute cleanup of Git worktrees tied to closed issues | [Use](skills/git-worktree-cleanup/USE_INSTRUCTIONS.md) |
 
-Browse all **19 approved skills** in **[CATALOG.md](CATALOG.md)** or **[SKILLS_INDEX.md](SKILLS_INDEX.md)**.
+Browse all **58 approved skills** in **[CATALOG.md](CATALOG.md)** or **[SKILLS_INDEX.md](SKILLS_INDEX.md)**.
 
 ---
 
-## Skill Anatomy
+## Skill Anatomy & Naming Conventions
 
-Every skill lives in `skills/<slug>/`:
+Every skill lives in `skills/<slug>/` using clean, descriptive `<domain>-<capability>` lowercase kebab-case (no numeric prefixes, duplicated words, or tool-brand suffixes):
 
 ```text
 skills/<slug>/

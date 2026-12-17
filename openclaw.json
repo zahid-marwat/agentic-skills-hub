@@ -5,9 +5,9 @@
   "last_verified": "2026-12-17",
   "repository": "https://github.com/zahid-marwat/agentic-skills-hub",
   "catalog": {
-    "total": 19,
-    "security_reviewed": 19,
-    "categories": 6
+    "total": 58,
+    "security_reviewed": 58,
+    "categories": 10
   },
   "install": {
     "manual": "git clone https://github.com/zahid-marwat/agentic-skills-hub.git && cp -R agentic-skills-hub/skills/<slug> ~/.agent-skills/<slug>"

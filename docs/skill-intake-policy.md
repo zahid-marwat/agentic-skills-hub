@@ -18,9 +18,10 @@ permission.
 5. **Security:** inspect scripts, shell commands, downloads, credentials,
    filesystem changes, privileged or destructive operations, and prompt
    injection. Never execute imported scripts merely to inspect them.
-6. **Standardization:** use one skill directory with `SKILL.md`,
-   `metadata.json`, and optional `references/` or `examples/`. Document any
-   modifications and preserve attribution.
+6. **Standardization:** use one flat skill directory `skills/<slug>/` with
+   descriptive `<domain>-<capability>` lowercase kebab-case naming, `SKILL.md`,
+   `metadata.json`, `USE_INSTRUCTIONS.md`, and optional `references/`, `scripts/`,
+   or `examples/`. Document any modifications and preserve attribution.
 7. **Validation:** run the repository validation and index-generation scripts.
 
 Every included skill must have metadata for `name`, `description`, `category`,

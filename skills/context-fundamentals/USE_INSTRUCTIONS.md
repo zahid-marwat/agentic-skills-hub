@@ -1,0 +1,54 @@
+# Using the context-fundamentals skill
+
+This document instructs agents, orchestrators, and subagents on how to delegate to or invoke the `context-fundamentals` skill across agent conversations.
+
+## When to delegate to this skill
+
+Delegate to this skill when:
+- Design and audit agent context architecture (system prompts, tool definitions, retrieved docs, and memory) to prevent context bloat.
+- A workflow requires specialized `ai, agents & context engineering` guidance covered by `context-fundamentals`.
+
+Do **not** use this skill for:
+- Tasks unrelated to `context-engineering, llm, prompting`.
+
+## Required context to pass
+
+The calling agent must provide:
+1. **Target files or scope**: Relevant code, configuration, infrastructure manifests, or specification paths.
+2. **Goal & constraints**: Expected outcome, runtime stack, and non-functional limits.
+3. **Verification status**: Any test, lint, or diagnostic outputs already gathered.
+
+## Invocation methods
+
+### Method 1: Subagent delegation (multi-agent workflow)
+
+When launching a subagent (via `invoke_subagent` or task runner):
+
+```json
+{
+  "role": "Context Engineer",
+  "prompt": "You are a specialist executing skills/context-fundamentals/SKILL.md.\n\nTarget Scope:\n<insert files or scope>\n\nInstructions:\nDesign and audit agent context architecture (system prompts, tool definitions, retrieved docs, and memory) to prevent context bloat. Follow all rules and constraints in skills/context-fundamentals/SKILL.md and return actionable findings or verified changes."
+}
+```
+
+### Method 2: Conversation prompt injection
+
+If activating within a single conversation:
+
+```text
+Activate the context-fundamentals skill (skills/context-fundamentals/SKILL.md).
+Design and audit agent context architecture (system prompts, tool definitions, retrieved docs, and memory) to prevent context bloat.
+```
+
+## Expected output format
+
+The delegated agent must return:
+1. **Summary & Artifacts**: Implemented changes, configurations, or structured audit findings with exact file paths.
+2. **Verification Summary**: Commands or checks executed, outcomes, and any remaining limitations.
+
+## Caller verification checklist
+
+Before accepting the output, the calling agent must check:
+- [ ] Deliverables follow all safety constraints and limitations defined in `skills/context-fundamentals/SKILL.md`.
+- [ ] Any generated commands or code avoid hardcoded secrets or destructive defaults.
+- [ ] Verification evidence matches the current workspace state.

@@ -110,7 +110,7 @@ The payoff compounds: each review pass that catches a real issue is a CI round-t
 
 ## Related
 
-- [Self-Push skill](../self-push/SKILL.md) — quality/laziness check that complements this structural review
+- [Submission Quality Gate skill](../submission-quality-gate/SKILL.md) — quality/laziness check that complements this structural review
 - [Multi-Lens Review skill](../multi-lens-review/SKILL.md) — deeper parallel review for high-stakes changes
 
 ## Agent instructions

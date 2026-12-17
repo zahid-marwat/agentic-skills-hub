@@ -1,0 +1,31 @@
+{
+  "name": "pre-release-review",
+  "display_name": "Pre-Release Readiness Review",
+  "description": "Run a read-only pre-release review for deploy readiness, migrations, config, secrets, rollout order, rollback risk, and launch blockers.",
+  "category": "Testing & Quality Assurance",
+  "tags": [
+    "release",
+    "checklist",
+    "qa",
+    "verification"
+  ],
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/agentic-awesome-skills",
+  "upstream_source": "https://github.com/chaunsin/agent-skills",
+  "original_path": "skills/pre-release-review",
+  "author": "chaunsin",
+  "license": "Apache-2.0",
+  "source_commit": "ec0254763ac8d61a810899fe8d961c1ac01215e8",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

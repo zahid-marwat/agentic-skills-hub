@@ -1,0 +1,31 @@
+{
+  "name": "devtools-browser-testing",
+  "display_name": "DevTools Browser Testing",
+  "description": "Test browser apps with Chrome DevTools MCP by inspecting live DOM, console logs, network traffic, screenshots, accessibility, and performance traces.",
+  "category": "Testing & Quality Assurance",
+  "tags": [
+    "browser-testing",
+    "devtools",
+    "e2e",
+    "verification"
+  ],
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/agentic-awesome-skills",
+  "upstream_source": "https://github.com/addyosmani/agent-skills",
+  "original_path": "skills/browser-testing-with-devtools",
+  "author": "Addy Osmani",
+  "license": "MIT",
+  "source_commit": "ec0254763ac8d61a810899fe8d961c1ac01215e8",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "multi-agent-patterns",
+  "display_name": "Multi-Agent Architecture Patterns",
+  "description": "This skill should be used when the user asks to \"design multi-agent system\", \"implement supervisor pattern\", \"create swarm architecture\", \"coordinate multiple agents\", or mentions.",
+  "category": "AI, Agents & Context Engineering",
+  "tags": [
+    "multi-agent",
+    "orchestration",
+    "supervisor",
+    "swarm"
+  ],
+  "framework": "Multi-Framework",
+  "verification": "security_reviewed",
+  "source_repository": "https://github.com/walidboulanouar/agentic-awesome-skills",
+  "upstream_source": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "original_path": "skills/multi-agent-patterns",
+  "author": "Muratcan Koylan",
+  "license": "MIT",
+  "source_commit": "ec0254763ac8d61a810899fe8d961c1ac01215e8",
+  "date_added": "2026-12-17",
+  "last_verified": "2026-12-17",
+  "adapted": true,
+  "supported_agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
+  ],
+  "admission_status": "Approved"
+}

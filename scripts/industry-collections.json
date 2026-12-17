@@ -1,62 +1,117 @@
 {
   "collections": [
     {
+      "slug": "ai-agents-and-context-engineering",
+      "icon": "🧠",
+      "title": "AI Agents & Context Engineering",
+      "summary": "Context budgets, degradation mitigation, multi-agent topologies, tool schemas, memory stores, RAG, and agent evaluation.",
+      "skills": [
+        "context-fundamentals",
+        "context-degradation",
+        "context-optimization",
+        "multi-agent-patterns",
+        "agent-tool-design",
+        "agent-memory-systems",
+        "agent-evaluation",
+        "ai-agent-architecture",
+        "rag-infrastructure"
+      ]
+    },
+    {
       "slug": "code-review-and-qa",
       "icon": "✅",
-      "title": "Code Review, Adversarial Audit & QA",
-      "summary": "Skeptical diff reviews, multi-lens audits, red-team falsification, pre-landing checks, and self-push verification gates.",
+      "title": "Code Review, Adversarial Audit & Testing",
+      "summary": "Skeptical diff reviews, adversarial audits, multi-lens passes, simplification, bug hunting, and browser QA verification.",
       "skills": [
         "code-review",
-        "gauntlet",
+        "adversarial-code-audit",
         "multi-lens-review",
         "pre-landing-review",
-        "self-push"
+        "submission-quality-gate",
+        "code-simplification",
+        "batch-refactor-orchestration",
+        "code-bug-hunting",
+        "pre-release-review",
+        "devtools-browser-testing",
+        "browser-qa-automation"
+      ]
+    },
+    {
+      "slug": "backend-and-data-engineering",
+      "icon": "🗄️",
+      "title": "Backend, APIs & Database Engineering",
+      "summary": "GraphQL API design, Postgres tuning, Neon serverless, Drizzle migration conflicts, Redis caching, rate limiting, and secure uploads.",
+      "skills": [
+        "graphql-api-design",
+        "neon-postgres-patterns",
+        "drizzle-migration-conflicts",
+        "postgresql-operations",
+        "redis-caching-ops",
+        "api-rate-limiting",
+        "secure-file-uploads",
+        "laravel-multi-tenancy"
+      ]
+    },
+    {
+      "slug": "devops-cloud-and-sre",
+      "icon": "☁️",
+      "title": "DevOps, Cloud, SRE & Diagnostics",
+      "summary": "DevContainers, GitHub Actions CI/CD, Docker Compose, Kubernetes, ArgoCD GitOps, Prometheus/Grafana, incidents, and runbooks.",
+      "skills": [
+        "devcontainer-setup",
+        "github-actions-cicd",
+        "docker-compose-ops",
+        "kubernetes-operations",
+        "argocd-gitops",
+        "prometheus-grafana-monitoring",
+        "debugging-playbook",
+        "incident-response-management",
+        "operational-runbook-authoring",
+        "git-worktree-cleanup",
+        "git-commit-conventions"
       ]
     },
     {
       "slug": "frontend-design-systems",
       "icon": "🎨",
-      "title": "Frontend Craft, Design Systems & Accessibility",
-      "summary": "Anti-AI-slop design floors, curated visual themes, design intelligence catalogs, UI critiques, and React WCAG accessibility.",
+      "title": "Frontend Craft, Performance & Accessibility",
+      "summary": "Anti-AI-slop design floors, UI critiques, design systems, Core Web Vitals, motion performance, and WCAG accessibility.",
       "skills": [
-        "hallmark",
-        "impeccable",
+        "anti-slop-web-design",
+        "frontend-design-critique",
+        "ui-ux-design-system",
+        "ui-baseline-standards",
         "react-accessibility",
-        "ui-ux-pro-max"
+        "web-accessibility-fixes",
+        "react-component-performance",
+        "ui-motion-performance",
+        "lighthouse-performance-gate"
+      ]
+    },
+    {
+      "slug": "security-and-compliance-ops",
+      "icon": "🛡️",
+      "title": "Security Engineering & Threat Modeling",
+      "summary": "Trust-boundary secure coding, SAST scanning, dependency CVE auditing, and STRIDE threat modeling.",
+      "skills": [
+        "secure-coding",
+        "sast-security-scanning",
+        "dependency-vulnerability-scanning",
+        "stride-threat-modeling"
       ]
     },
     {
       "slug": "autonomous-agent-workflows",
       "icon": "🤖",
-      "title": "Autonomous Agents & Spec-Driven Engineering",
-      "summary": "Multi-phase autonomous session loops, ticket-queue verification, five-element scoping specs, and progressive context optimization.",
+      "title": "Autonomous Workflows, Specs & Learning",
+      "summary": "Autonomous session orchestration, ticket-queue loops, five-element specs, progressive docs disclosure, storytelling, and review triage.",
       "skills": [
         "autonomous-session-workflow",
         "five-element-spec",
-        "progressive-disclosure",
-        "ralph-loop"
-      ]
-    },
-    {
-      "slug": "security-ops-and-diagnostics",
-      "icon": "🛡️",
-      "title": "Security Hygiene, Diagnostics & Developer Ops",
-      "summary": "Trust-boundary secure coding, deterministic debugging, safe Git worktree cleanup, and multi-tenant architecture patterns.",
-      "skills": [
-        "secure-coding",
-        "debugging-playbook",
-        "clean-closed-issue-worktrees",
-        "tenancy-development"
-      ]
-    },
-    {
-      "slug": "knowledge-and-triage",
-      "icon": "📚",
-      "title": "Technical Learning & Product Feedback Triage",
-      "summary": "Source-grounded pedagogy for dense technical material and structured P0-P3 triage of public customer review data.",
-      "skills": [
+        "ticket-queue-loop",
+        "docs-progressive-disclosure",
         "concept-to-story",
-        "shopify-app-review-triage-workflow"
+        "app-review-triage"
       ]
     }
   ]
